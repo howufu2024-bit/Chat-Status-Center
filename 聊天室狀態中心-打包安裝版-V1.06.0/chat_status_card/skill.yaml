@@ -1,0 +1,8 @@
+name: chat_status_card
+version: 1.06.0
+description: Live-query the current chat context usage and show a status card with compact/clear options; sync snapshots to the chat status center space.
+triggers:
+  - 聊天室狀態
+  - status
+  - 狀態檢測
+  - 你超載了嗎
